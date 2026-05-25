@@ -1,0 +1,68 @@
+# Environment variables (CRITICAL - never commit)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Python virtual environments
+.venv/
+venv/
+ENV/
+env/
+.Python
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Build directories
+build/
+dist/
+wheels/
+*.whl
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.sublime-project
+.sublime-workspace
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+Pycharm
+.venv/
+
+# uv lock file (if not using)
+uv.lock
